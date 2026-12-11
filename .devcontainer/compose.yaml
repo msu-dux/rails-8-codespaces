@@ -1,4 +1,4 @@
-name: "store"
+name: "rails8"
 
 services:
   rails-app:
