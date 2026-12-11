@@ -1,24 +1,21 @@
-# README
+# Rails 8 on Codespaces
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+A base Rails 8.1.4.1 install configured for Github Codespaces development.
 
-Things you may want to cover:
+## Installation
 
-* Ruby version
-
-* System dependencies
-
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+1. Create a new Codespaces instance on `main`.
+2. Allow the instance to load (this could take a few minutes) and a terminal prompt to appear.
+3. Install the required Ruby Gems:
+```
+bundle install
+```
+4. Check that Rails is installed properly:
+```
+rails -v
+Rails 8.1.4.1
+```
+5. Start the development server:
+```
+rails s
+```
